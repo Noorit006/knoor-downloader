@@ -1,0 +1,7 @@
+# Third-party binaries: build.ps1 downloads them
+bin/
+# Build output: upload release/ files to GitHub Releases, don't commit them
+build/
+release/
+__pycache__/
+*.pyc
